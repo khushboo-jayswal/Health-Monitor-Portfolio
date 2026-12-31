@@ -1,9 +1,4 @@
-
-#!/usr/bin/env bash
-set -e
-
 python -m streamlit run streamlit_app.py \
     --server.address 0.0.0.0 \
     --server.port 8000 \
-    --server.headless true \
-    --browser.gatherUsageStats false
+    --server.headless true
