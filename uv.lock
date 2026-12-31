@@ -45,15 +45,21 @@ wheels = [
 ]
 
 [[package]]
-name = "blank-app-template"
+name = "cloud-service-health-monitor"
 version = "0.1.0"
 source = { virtual = "." }
 dependencies = [
+    { name = "pandas" },
+    { name = "requests" },
     { name = "streamlit" },
 ]
 
 [package.metadata]
-requires-dist = [{ name = "streamlit", specifier = ">=1.61.1" }]
+requires-dist = [
+    { name = "streamlit", specifier = ">=1.61.1" },
+    { name = "pandas", specifier = ">=3.0.3,<4.0" },
+    { name = "requests", specifier = ">=2.34.0,<3.0" },
+]
 
 [[package]]
 name = "certifi"
